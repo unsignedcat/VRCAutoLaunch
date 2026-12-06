@@ -2,7 +2,7 @@
 	"source": "builtin",
 	"applications": [
 		{
-			"app_key": "i5ucc.VRCAutolaunch",
+			"app_key": "unsignedcat.VRCAutolaunch",
 			"launch_type": "binary",
 			"binary_path_windows": "./VRCAutoLaunch.exe",
 			"is_dashboard_overlay": true,

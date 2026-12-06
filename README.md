@@ -1,4 +1,4 @@
-# VRCAutolaunch [![Github All Releases](https://img.shields.io/github/downloads/i5ucc/VRCAutoLaunch/total.svg)](https://github.com/I5UCC/VRCAutoLaunch/releases/latest)
+# VRCAutolaunch [![Github All Releases](https://img.shields.io/github/downloads/unsignedcat/VRCAutoLaunch/total.svg)](https://github.com/unsignedcat/VRCAutoLaunch/releases/latest)
 
 A lightweight program that Automatically launches external programs with VRChat.
 
@@ -8,7 +8,7 @@ Useful if you use a boatload of different OSC programs and dont want to start th
 
 # Install
 ## Automatic
-1. Download the [newest release](https://github.com/I5UCC/VRCAutolaunch/releases/latest)<br>
+1. Download the [newest release](https://github.com/unsignedcat/VRCAutolaunch/releases/latest)<br>
 
 2. Unpack the zip somewhere it will stay in. e.g. C:/.<br>
 
@@ -16,12 +16,12 @@ Useful if you use a boatload of different OSC programs and dont want to start th
 - On ***non*** Windows Home Edition: ***install.bat*** activates Audit process tracking and creates a Scheduled Task with a custom filter to automatically start with vrchat.<br>
 - On Windows Home Edition: ***install.bat*** creates a Scheduled Task that launches on startup.
 
-4. Add all your programs to config.json. look under [#Usage](https://github.com/I5UCC/VRCAutoLaunch#usage) on how to do that.<br>
+4. Add all your programs to config.json. look under [#Usage](https://github.com/unsignedcat/VRCAutoLaunch#usage) on how to do that.<br>
 
 5. Now all of your programs will run on VRChat startup!<br>
 
 ## Manual
-1. Download the [newest release](https://github.com/I5UCC/VRCAutolaunch/releases/latest)<br>
+1. Download the [newest release](https://github.com/unsignedcat/VRCAutolaunch/releases/latest)<br>
 
 2. Unpack the zip somewhere it will stay in. e.g. C:/.<br>
 
